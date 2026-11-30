@@ -3,33 +3,33 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy — Wobl: Romantic Games</title>
+<title>Privacy Policy — Romantic Games</title>
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
 <main>
-<nav><a href="./">Wobl: Romantic Games</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
+<nav><a href="./">Romantic Games</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
 
 <h1>Privacy Policy</h1>
-<p class="date">Wobl: Romantic Games — last updated 20 October 2026</p>
+<p class="date">Romantic Games — last updated 30 November 2026</p>
 
-<p class="lede">Wobl: Romantic Games collects nothing about you. There are no accounts, no analytics, no tracking and no advertising. What you and your partner type and answer stays on your phone.</p>
+<p class="lede">What you and your partner type and answer stays on your phone: your names, your answers and the cards you read are never sent anywhere. There are no accounts, no tracking and no advertising. From version 1.0.1 the app sends anonymous usage statistics so we can see what to improve — this page says exactly what they contain.</p>
 
-<p>The rest of this page explains exactly what the app keeps, what it sends and to whom, because “we collect nothing” is easy to write and worth being specific about.</p>
+<p>The rest of this page explains exactly what the app keeps, what it sends and to whom.</p>
 
 <h2>What stays on your phone</h2>
 <p>Everything the app remembers is stored locally on the device and never leaves it:</p>
 <ul>
   <li>the two first names you enter at the start, so the cards can address each of you;</li>
   <li>your settings — language, theme, chosen level and game modes, haptics;</li>
-  <li>the shuffle state that keeps a card from repeating too soon, and a note of which free trial rounds have been played;</li>
+  <li>the shuffle state that keeps a card from repeating too soon;</li>
   <li>a note of whether a subscription or the lifetime purchase is active, so the app works offline;</li>
   <li>a random identifier the app generates the first time you open the purchase screen, for example <code>wbr-3f2ab19c…</code>. It is created on the device, it is not derived from anything about you or your phone, and its only job is to tell the purchase service which install bought access.</li>
 </ul>
 <p>Your answers in the games — which card you picked, how you voted, what you guessed — are held in memory for that round and are not written anywhere. Nothing you answer is ever sent to us or to anyone else. Deleting the app deletes all of the above with it.</p>
 
 <h2>What leaves your phone</h2>
-<p>The games themselves are fully offline: you can play the entire app in airplane mode. Two technical connections exist, and neither carries anything personal or anything about how you play.</p>
+<p>The games themselves are fully offline: you can play the entire app in airplane mode. When there is a connection, the app talks to three services.</p>
 
 <h3>1. Purchases (Apple, and RevenueCat)</h3>
 <p>Subscriptions and the lifetime purchase are sold by Apple through the App Store. Apple handles the payment; we never see your name, email, Apple Account or card details.</p>
@@ -44,9 +44,23 @@
 <h3>2. Content updates (Expo)</h3>
 <p>New cards and fixes are delivered as content updates rather than full app releases. On launch the app asks Expo’s update service whether a newer version of the app’s content exists. That request carries the technical details any internet request carries — IP address, platform, app and runtime version — and nothing else. No identifier the app created is sent with it. See <a href="https://expo.dev/privacy">Expo’s privacy policy</a>.</p>
 
+<h3>3. Usage statistics (PostHog)</h3>
+<p>From version 1.0.1 the app records how it is used and sends this, in small batches, to <a href="https://posthog.com/privacy" rel="noopener">PostHog</a> (PostHog Inc.), which stores it in the European Union, in Frankfurt. We use it to see which games and levels are played, where people get stuck and what to improve. It carries:</p>
+<ul>
+  <li>which screens are opened, by their name in the app, for example <code>/play/tod</code>, and how long each one stayed open;</li>
+  <li>what is tapped, by the button’s name in the app — never the text on it, which can be one of your names;</li>
+  <li>which game, level and deck you start, the number of a card within its deck when it is played or skipped, and when a game ends;</li>
+  <li>steps on the purchase screen (opened, plan chosen, purchase or restore and its result) and whether access is active; RevenueCat also passes purchase events to PostHog, joined by PostHog’s random identifier;</li>
+  <li>technical details: app version, device model, operating system and version, screen size, the app’s language and the region set in your phone’s settings;</li>
+  <li>a random identifier PostHog creates on the device, so that visits from the same install can be counted together.</li>
+</ul>
+<p><strong>Screen recordings.</strong> To see where people get stuck, the app records its own screens while it is in use — what the app shows and where it is tapped — and sends the recording to PostHog. Your names, the text of the cards and every answer are hidden in the recording before it leaves the phone, and the keyboard is not recorded at all. Nothing outside the app is recorded, and neither are its logs or network requests. Recordings are kept for 30 days.</p>
+<p><strong>Error reports.</strong> When the app hits an error or crashes, it sends a technical report so we can fix it: what went wrong and where in the app’s code, the app version, the device model and the operating system version.</p>
+<p>The statistics never carry your names, anything you type, the text of a card or any answer — not which option you picked, not whether you guessed right, not your matches in Mutual Yes. PostHog receives the IP address that comes with any internet request; it is set to discard it without storing it, and no location is worked out from it. The statistics are not linked to a name or an account, not combined with data from other apps or websites, and not used for advertising. They are kept for up to one year.</p>
+
 <h2>What we never do</h2>
 <ul>
-  <li>No analytics or telemetry of any kind. There is no analytics library in the app.</li>
+  <li>No sending of your names, your answers or the cards you read — not to us and not to anyone else.</li>
   <li>No advertising, no ad identifiers, no App Tracking Transparency prompt, because there is nothing to track.</li>
   <li>No accounts, no sign-in, no email collection.</li>
   <li>No selling, renting or sharing of data. There is no data to sell.</li>
@@ -54,15 +68,15 @@
 </ul>
 
 <h2>Age</h2>
-<p>Wobl: Romantic Games is for adults aged 18 and over. It does not knowingly collect personal information from anyone, of any age; the names you enter never leave the device.</p>
+<p>Romantic Games is for adults aged 18 and over. It does not knowingly collect personal information from anyone, of any age; the names you enter never leave the device, and the usage statistics contain nothing that identifies a person.</p>
 
 <h2>Your data, and removing it</h2>
-<p>To remove everything the app has stored, including both names, delete the app from your device. To change the names, open Settings in the app. If you would like the purchase record held by RevenueCat removed, write to us via <a href="support.html">Support</a> and we will ask them to delete it — note that this may prevent restoring the purchase later. Cancelling a subscription is done in your Apple Account settings, not by deleting the app.</p>
+<p>To remove everything the app has stored, including both names, delete the app from your device. To change the names, open Settings in the app. If you would like the purchase record held by RevenueCat removed, write to us via <a href="support.html">Support</a> and we will ask them to delete it — note that this may prevent restoring the purchase later. Cancelling a subscription is done in your Apple Account settings, not by deleting the app. To have the usage statistics of your install deleted, write to us via Support; deleting the app also creates a new random identifier on the next install.</p>
 
 <h2>Changes</h2>
 <p>If this policy changes, the date at the top changes with it. If a future version of the app ever starts collecting something, that will be said here plainly, before it ships.</p>
 
-<footer>Wobl: Romantic Games. <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a> · <a href="support.html">Support</a>.</footer>
+<footer>Romantic Games. <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a> · <a href="support.html">Support</a>.</footer>
 </main>
 </body>
 </html>
